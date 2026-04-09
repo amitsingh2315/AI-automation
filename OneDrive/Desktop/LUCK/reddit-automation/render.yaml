@@ -1,0 +1,38 @@
+# Render deployment configuration
+# Deploy to https://render.com using this file.
+# Push this repo to GitHub, then connect it to Render — it auto-reads render.yaml.
+
+services:
+  # ─── API Service ──────────────────────────────────────────────────────────
+  - type: web
+    name: reddit-automation-api
+    runtime: docker           # Use our Dockerfile (includes Playwright + Chromium)
+    dockerfilePath: ./Dockerfile
+    plan: free                # Render free tier (512MB RAM, auto-sleep after inactivity)
+    
+    # Environment variables — set secrets in Render Dashboard, not here
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: LOG_LEVEL
+        value: "INFO"
+      # Optional: Add your CAPTCHA API keys in Render Dashboard
+      # - key: TWOCAPTCHA_API_KEY
+      #   value: your_key_here
+      # - key: CAPSOLVER_API_KEY
+      #   value: your_key_here
+      # Optional: Proxy configuration
+      # - key: PROXY_LIST
+      #   value: "http://proxy1:8080,http://proxy2:8080"
+
+    # Health check path
+    healthCheckPath: /health
+
+    # Auto-deploy when you push to main branch
+    autoDeploy: true
+
+    # Persistent disk for sessions (optional — free tier has ephemeral storage)
+    # disk:
+    #   name: sessions-disk
+    #   mountPath: /app/sessions
+    #   sizeGB: 1
