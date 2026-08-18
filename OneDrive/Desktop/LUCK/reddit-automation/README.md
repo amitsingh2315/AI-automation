@@ -1,4 +1,4 @@
-# 🤖 Reddit Automation API
+#  Reddit Automation API
 
 A **production-ready Reddit automation backend** built with **FastAPI + Playwright**.
 
@@ -12,7 +12,7 @@ All functionality is exposed through **REST APIs** with built-in **anti-detectio
 
 ---
 
-# 🌐 Live Demo
+#  Live Demo
 
 Live API  
 https://reddit-automation-api.onrender.com/
@@ -28,7 +28,7 @@ https://reddit-automation-api.onrender.com/health
 
 ---
 
-# 🖥️ Screenshots
+#  Screenshots
 
 ## Landing Page
 
@@ -42,7 +42,7 @@ https://reddit-automation-api.onrender.com/health
 
 ---
 
-# 🚀 Features
+#  Features
 
 - Reddit account creation automation
 - Subreddit joining automation
@@ -60,7 +60,7 @@ https://reddit-automation-api.onrender.com/health
 
 ---
 
-# 📦 Project Structure
+#  Project Structure
 
 ```
 reddit-automation/
@@ -95,7 +95,7 @@ reddit-automation/
 
 ---
 
-## 1️⃣ Clone Repository
+## 1️ Clone Repository
 
 ```
 git clone https://github.com/YOUR_USERNAME/reddit-automation-api.git
@@ -104,7 +104,7 @@ cd reddit-automation-api
 
 ---
 
-## 2️⃣ Create Virtual Environment
+## 2️ Create Virtual Environment
 
 Windows
 
@@ -122,7 +122,7 @@ source venv/bin/activate
 
 ---
 
-## 3️⃣ Install Dependencies
+## 3️ Install Dependencies
 
 ```
 pip install -r requirements.txt
@@ -130,7 +130,7 @@ pip install -r requirements.txt
 
 ---
 
-## 4️⃣ Install Playwright Browser
+## 4️ Install Playwright Browser
 
 ```
 playwright install chromium
@@ -144,7 +144,7 @@ playwright install-deps chromium
 
 ---
 
-## 5️⃣ Run Server
+## 5️ Run Server
 
 ```
 uvicorn main:app --host 0.0.0.0 --port 8000 --reload
@@ -158,7 +158,7 @@ http://localhost:8000
 
 ---
 
-# 📖 API Documentation
+#  API Documentation
 
 Swagger UI
 
@@ -174,7 +174,7 @@ http://localhost:8000/redoc
 
 ---
 
-# 🔌 API Endpoints
+#  API Endpoints
 
 ## POST /create-account
 
@@ -256,7 +256,7 @@ Response
 
 ---
 
-# 🛡️ Anti-Detection Mechanisms
+#  Anti-Detection Mechanisms
 
 | Mechanism | Description |
 |----------|-------------|
@@ -293,7 +293,7 @@ pip install 2captcha-python
 
 ---
 
-# 🔁 Retry Mechanism
+#  Retry Mechanism
 
 Automation uses exponential backoff:
 
@@ -310,7 +310,7 @@ Retries
 
 ---
 
-# 📋 Logging
+#  Logging
 
 Logs are written to
 
@@ -327,7 +327,7 @@ Example
 
 ---
 
-# 🌐 Deployment
+#  Deployment
 
 ## Render
 
@@ -345,7 +345,7 @@ https://reddit-automation-api.onrender.com
 
 ---
 
-# 🐳 Docker
+#  Docker
 
 Build image
 
@@ -361,7 +361,7 @@ docker run -d -p 8000:8000 reddit-automation
 
 ---
 
-# ⚠️ Disclaimer
+#  Disclaimer
 
 This project is for **educational purposes only**.
 
